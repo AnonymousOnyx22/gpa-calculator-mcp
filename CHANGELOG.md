@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.10
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - needed_on_final returns a new final_grade_scenarios field with the score needed on the final for each of A, B and C on the chosen scale, side by side. A letter the scale does not have, such as B on the uk-classification scale, is left out. The text answer and the existing fields are unchanged.
 - weighted_grade no longer shows a literal backslash n in its text answer. The line breaks now render as real line breaks. The numbers and fields are unchanged.
