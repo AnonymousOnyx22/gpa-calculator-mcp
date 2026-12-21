@@ -1,6 +1,6 @@
 {
   "name": "gpa-calculator-mcp",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "gpa calculator mcp server. Works offline, no account. Calculate GPA, CGPA and SGPA, a weighted GPA, weighted grades and final grades. Plan a target grade and target GPA, find out what grade you need on the final, convert letter grades and translate a GPA between scales.",
   "type": "module",
   "main": "build/src/index.js",
@@ -84,7 +84,10 @@
     "ai-agent",
     "claude",
     "chatgpt",
-    "cursor"
+    "cursor",
+    "claude-desktop",
+    "claude-code",
+    "windsurf"
   ],
   "author": "AnonymousOnyx22",
   "license": "MIT",
@@ -92,7 +95,7 @@
     "type": "git",
     "url": "git+https://github.com/AnonymousOnyx22/gpa-calculator-mcp.git"
   },
-  "homepage": "https://github.com/AnonymousOnyx22/gpa-calculator-mcp#readme",
+  "homepage": "https://brightspacemcp.com/more-mcps/",
   "bugs": {
     "url": "https://github.com/AnonymousOnyx22/gpa-calculator-mcp/issues"
   },
